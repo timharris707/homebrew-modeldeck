@@ -1,6 +1,6 @@
 cask "modeldeck" do
-  version "1.1.31"
-  sha256 "634a188aaa8818b52685b122b9e46fb32e39bbd80916e7b9353c6a887a67ee63"
+  version "1.1.32"
+  sha256 "bcda7108f2d712955bfd94680ade6d68f391704e3ccce87f41eeaebd204d8491"
 
   url "https://github.com/timharris707/modeldeck/releases/download/v#{version}/ModelDeck-#{version}.dmg"
   name "ModelDeck"
